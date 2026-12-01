@@ -1,0 +1,28 @@
+# Build artifacts
+/target/
+/dist/
+*.exe
+*.pdb
+*.rs.bk
+
+# Local tooling and configuration
+.omc
+/work/
+.env
+.env.*
+!.env.example
+*.log
+
+# Game data, recordings, and IDA databases
+*.vpk
+*.dem
+*.i64
+*.idb
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+
+Thumbs.db
+.DS_Store
